@@ -1,0 +1,16 @@
+# Build output
+dist/
+_stage*/
+*.zip
+*.7z
+*.sha256
+
+# Logs and Python
+*.log
+__pycache__/
+*.pyc
+
+# Local profiles and test data
+profile*/
+*.tmp
+PUBLISHING.md
